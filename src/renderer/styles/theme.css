@@ -1,0 +1,85 @@
+/* Design tokens. Cool slate surfaces, one configurable accent, one colour per kind of commitment.
+   Components only use these variables, never raw colours. */
+:root {
+  color-scheme: light;
+  --bg: #f3f5f9;
+  --surface: #ffffff;
+  --surface-2: #edf0f7;
+  --surface-3: #e1e6f0;
+  --line: #d5dce9;
+  --control-line: #7f8aa3;
+  --text: #141b2b;
+  --text-2: #3f4b63;
+  --text-3: #56627b;
+  --danger: #a81b1b;
+  --danger-fill: #b91c1c;
+  --danger-soft: #fdeaea;
+  --warn: #8a4207;
+  --warn-soft: #fdf1dd;
+  --ok: #116932;
+  --ok-soft: #e3f5e9;
+  --shadow-pop: 0 12px 32px rgb(20 27 43 / 0.18);
+  --overlay: rgb(20 27 43 / 0.45);
+
+  --k-school: #2563eb;
+  --k-study: #a85a06;
+  --k-workout: #15803d;
+  --k-activity: #7c3aed;
+  --k-event: #be185d;
+  --k-habit: #0e7490;
+  --k-exam: #b91c1c;
+  --k-pause: #64748b;
+  --k-commute: #64748b;
+
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 14px;
+  --font-body: 'Barlow', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Barlow Condensed', 'Barlow', 'Segoe UI', sans-serif;
+  --speed: 180ms;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #131a28;
+  --surface: #1b2437;
+  --surface-2: #222d43;
+  --surface-3: #2c3953;
+  --line: #313e5a;
+  --control-line: #7584a5;
+  --text: #eef2fa;
+  --text-2: #c3cce0;
+  --text-3: #9fabc4;
+  --danger: #ff9b9b;
+  --danger-fill: #c52a2a;
+  --danger-soft: #3f202b;
+  --warn: #fcc86b;
+  --warn-soft: #3a2d15;
+  --ok: #6ee7a0;
+  --ok-soft: #153527;
+  --shadow-pop: 0 14px 36px rgb(0 0 0 / 0.5);
+  --overlay: rgb(5 9 18 / 0.66);
+
+  --k-school: #6ea8fe;
+  --k-study: #f5b042;
+  --k-workout: #4ade80;
+  --k-activity: #b79bfb;
+  --k-event: #f78fc0;
+  --k-habit: #4fd1e8;
+  --k-exam: #ff8f8f;
+  --k-pause: #9aa8c0;
+  --k-commute: #9aa8c0;
+}
+
+/* Accent presets. --accent is a fill, --on-accent the text on it, --accent-text a readable text colour. */
+:root, :root[data-accent='orange'] { --accent: #f97316; --accent-hover: #ea6a0c; --on-accent: #1c1006; --accent-text: #a8430a; --accent-soft: #ffeddf; }
+:root[data-accent='blue'] { --accent: #2563eb; --accent-hover: #1d4fd0; --on-accent: #ffffff; --accent-text: #1c4ec9; --accent-soft: #e4edff; }
+:root[data-accent='green'] { --accent: #22b35a; --accent-hover: #1da04f; --on-accent: #04160b; --accent-text: #116932; --accent-soft: #e0f5e8; }
+:root[data-accent='violet'] { --accent: #7c3aed; --accent-hover: #6d2ed9; --on-accent: #ffffff; --accent-text: #6425c9; --accent-soft: #f0e8ff; }
+:root[data-accent='teal'] { --accent: #14a89a; --accent-hover: #109488; --on-accent: #02130f; --accent-text: #0d6a62; --accent-soft: #ddf4f1; }
+
+:root[data-theme='dark'], :root[data-theme='dark'][data-accent='orange'] { --accent-text: #ffa661; --accent-soft: #3d2a1f; }
+:root[data-theme='dark'][data-accent='blue'] { --accent-text: #93b8ff; --accent-soft: #1f3157; }
+:root[data-theme='dark'][data-accent='green'] { --accent-text: #63dd92; --accent-soft: #173a2b; }
+:root[data-theme='dark'][data-accent='violet'] { --accent-text: #c2abff; --accent-soft: #322856; }
+:root[data-theme='dark'][data-accent='teal'] { --accent-text: #52dccd; --accent-soft: #133a3d; }
